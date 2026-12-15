@@ -26,7 +26,7 @@ spec:
     binlog_format=row
     innodb_autoinc_lock_mode=2
     max_allowed_packet=256M
-    max_connections=300
+    max_connections=500
     extra_max_connections=5
     thread-handling = pool-of-threads
     thread_pool_size=4

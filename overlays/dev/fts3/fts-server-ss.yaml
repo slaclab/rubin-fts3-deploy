@@ -6,7 +6,7 @@ metadata:
     app: fts3-server
 spec:
   serviceName: usdf-fts3-server
-  replicas: 2
+  replicas: 5
   selector:
     matchLabels:
       app: fts3-server
