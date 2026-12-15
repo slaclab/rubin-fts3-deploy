@@ -26,10 +26,17 @@ spec:
     binlog_format=row
     innodb_autoinc_lock_mode=2
     max_allowed_packet=256M
+    max_connections=300
+    extra_max_connections=5
+    thread-handling = pool-of-threads
+    thread_pool_size=4
+    thread_pool_max_threads=64
+    thread_pool_stall_limit=50
+    wait_timeout=3600
+    interactive_timeout=3600
 
     [mysqld]
     max_user_connections=0
-    max_connections=500
     innodb_buffer_pool_size=4G
 
   resources:
