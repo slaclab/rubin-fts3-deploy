@@ -27,10 +27,18 @@ spec:
     innodb_autoinc_lock_mode=2
     max_allowed_packet=256M
 
-    [mysqld]
+    max_connections=1000
     max_user_connections=0
-    max_connections=500
-    innodb_buffer_pool_size=4G
+    extra_max_connections=10
+    wait_timeout=1800
+    interactive_timeout=1800
+
+    thread-handling = pool-of-threads
+    thread_pool_size=4
+    thread_pool_max_threads=128
+    thread_pool_stall_limit=50
+
+    innodb_buffer_pool_size=14G
 
   resources:
     requests:
