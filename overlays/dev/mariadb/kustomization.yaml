@@ -2,10 +2,7 @@ namespace: fts3-db
 
 resources:
   - ns.yaml
-#  - mariadb-cluster.yaml
   - mariadb-cluster-solo.yaml
-  - fts3-users.yaml
-  - fts3-grants.yaml
   - fts3-solo-users.yaml
   - fts3-solo-grants.yaml
 #  - backup.yaml
